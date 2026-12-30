@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "PyroStudio Bridge",
+  "version": "0.1.0",
+  "description": "Envía consultas SQL y enlaces de datos (CSV/JSON) a PyroStudio desde el menú contextual.",
+  "permissions": ["contextMenus", "scripting", "activeTab"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
