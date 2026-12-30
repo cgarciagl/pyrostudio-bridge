@@ -50,3 +50,7 @@ Mensaje y respuestas:
 - `notifications`: avisa cuando no se pudo enviar.
 
 [Política de privacidad](PRIVACY.md) · [Publicar en la Chrome Web Store](store/PUBLICAR.md)
+
+## Licencia
+
+[MIT](LICENSE)

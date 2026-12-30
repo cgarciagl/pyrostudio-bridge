@@ -50,3 +50,7 @@ Message and answers:
 - `notifications`: tells you when it could not be sent.
 
 [Privacy policy](PRIVACY.md)
+
+## License
+
+[MIT](LICENSE)
