@@ -1,0 +1,26 @@
+{
+  "description": {
+    "message": "Sends the SQL you select on a page to PyroStudio."
+  },
+  "menuSendSelection": {
+    "message": "Send selection to PyroStudio"
+  },
+  "notSentTitle": {
+    "message": "The query was not sent"
+  },
+  "errorUnreadable": {
+    "message": "The text cannot be read here with its line breaks (this happens in PDFs and in parts from another site). Copy the query and paste it in PyroStudio."
+  },
+  "errorNotLinked": {
+    "message": "PyroStudio did not answer. Open it and turn on Settings > SQL editor > Receive queries from the browser."
+  },
+  "errorNotOpened": {
+    "message": "PyroStudio took too long to open. Open it and send the query again."
+  },
+  "errorTooLarge": {
+    "message": "The query is too large to send from the browser."
+  },
+  "errorUnexpected": {
+    "message": "PyroStudio could not receive the query. Copy it and paste it there."
+  }
+}

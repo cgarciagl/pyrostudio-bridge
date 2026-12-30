@@ -1,0 +1,26 @@
+{
+  "description": {
+    "message": "Envia ao PyroStudio o SQL que você selecionar em uma página."
+  },
+  "menuSendSelection": {
+    "message": "Enviar seleção ao PyroStudio"
+  },
+  "notSentTitle": {
+    "message": "A consulta não foi enviada"
+  },
+  "errorUnreadable": {
+    "message": "Aqui não é possível ler o texto com as quebras de linha (acontece em PDFs e em partes de outro site). Copie a consulta e cole no PyroStudio."
+  },
+  "errorNotLinked": {
+    "message": "O PyroStudio não respondeu. Abra-o e ative Configurações > Editor SQL > Receber consultas do navegador."
+  },
+  "errorNotOpened": {
+    "message": "O PyroStudio demorou demais para abrir. Abra-o e envie a consulta de novo."
+  },
+  "errorTooLarge": {
+    "message": "A consulta é grande demais para enviar pelo navegador."
+  },
+  "errorUnexpected": {
+    "message": "O PyroStudio não conseguiu receber a consulta. Copie-a e cole lá."
+  }
+}
