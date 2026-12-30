@@ -24,6 +24,8 @@ Para cada versión nueva: subir `version` en `manifest.json`, correr `python scr
 
 El nombre y la descripción corta salen del paquete.
 
+No enumerar los motores de base de datos en las descripciones: la tienda lo rechaza como exceso de palabras clave.
+
 ### Description: English
 
 ```
@@ -40,8 +42,6 @@ Requires PyroStudio 2.0 or later, for Windows, macOS or Linux:
 https://github.com/cgarciagl/PyroStudio/releases
 
 To start, turn on Settings > SQL editor > Receive queries from the browser in PyroStudio.
-
-PyroStudio works with MariaDB, MySQL, PostgreSQL, SQL Server, Oracle, Firebird, SQLite and DuckDB.
 ```
 
 ### Description: Spanish
@@ -60,8 +60,6 @@ Necesita PyroStudio 2.0 o posterior, para Windows, macOS o Linux:
 https://github.com/cgarciagl/PyroStudio/releases
 
 Para empezar, activa en PyroStudio Configuración > Editor SQL > Recibir consultas del navegador.
-
-PyroStudio funciona con MariaDB, MySQL, PostgreSQL, SQL Server, Oracle, Firebird, SQLite y DuckDB.
 ```
 
 ### Description: Portuguese (Brazil)
@@ -80,8 +78,6 @@ Requer o PyroStudio 2.0 ou posterior, para Windows, macOS ou Linux:
 https://github.com/cgarciagl/PyroStudio/releases
 
 Para começar, ative no PyroStudio Configurações > Editor SQL > Receber consultas do navegador.
-
-O PyroStudio funciona com MariaDB, MySQL, PostgreSQL, SQL Server, Oracle, Firebird, SQLite e DuckDB.
 ```
 
 ## Privacy
