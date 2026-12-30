@@ -9,7 +9,7 @@
     "message": "No se envió la consulta"
   },
   "errorUnreadable": {
-    "message": "Aquí no se puede leer el texto con sus saltos de línea (pasa en los PDF y en partes de otro sitio). Copia la consulta y pégala en PyroStudio."
+    "message": "Copia la consulta y pégala en PyroStudio. Aquí no se puede leer con sus saltos de línea: pasa en los PDF y en partes de otro sitio."
   },
   "errorNotLinked": {
     "message": "PyroStudio no respondió. Ábrelo y activa Configuración > Editor SQL > Recibir consultas del navegador."

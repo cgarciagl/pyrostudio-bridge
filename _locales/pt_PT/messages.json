@@ -9,7 +9,7 @@
     "message": "A consulta não foi enviada"
   },
   "errorUnreadable": {
-    "message": "Aqui não é possível ler o texto com as quebras de linha (acontece em PDFs e em partes de outro site). Copie a consulta e cole no PyroStudio."
+    "message": "Copie a consulta e cole no PyroStudio. Aqui não é possível ler as quebras de linha: acontece em PDFs e em partes de outro site."
   },
   "errorNotLinked": {
     "message": "O PyroStudio não respondeu. Abra-o e ative Configurações > Editor SQL > Receber consultas do navegador."

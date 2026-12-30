@@ -1,52 +1,50 @@
 # PyroStudio Bridge
 
-Extensión de Chrome (Manifest V3) que envía consultas SQL y enlaces de datos (CSV/JSON) a [PyroStudio](https://github.com/cgarciagl/PyroStudio) desde el menú contextual.
+[English](README.en.md)
 
-> **Requisito:** el sistema debe tener registrado el protocolo `pyrostudio://`. PyroStudio todavía no lo registra; hasta que lo haga, la extensión genera la URI pero no se abrirá ninguna aplicación.
+Extensión de Chrome (Manifest V3) que envía a [PyroStudio](https://github.com/cgarciagl/PyroStudio) el SQL que selecciones en una página. La consulta se abre en una pestaña de PyroStudio, **sin ejecutarse**.
+
+Está en español, inglés y portugués, según el idioma del navegador.
 
 ## Instalación
 
 1. Clona el repositorio: `git clone https://github.com/cgarciagl/pyrostudio-bridge.git`
-2. Abre `chrome://extensions`.
-3. Activa el **Modo desarrollador**.
-4. Pulsa **Cargar descomprimida** y elige la carpeta `pyrostudio-bridge`.
+2. Abre `chrome://extensions` (en Edge, `edge://extensions`).
+3. Activa el **Modo desarrollador**, pulsa **Cargar descomprimida** y elige la carpeta `pyrostudio-bridge`.
+4. En PyroStudio 2.0 o posterior, activa **Configuración > Editor SQL > Recibir consultas del navegador**.
 
 ## Uso
 
-- **Enviar selección a PyroStudio:** selecciona una consulta SQL en cualquier página y haz clic derecho.
-- **Abrir enlace de datos en PyroStudio:** haz clic derecho sobre un enlace a un archivo CSV o JSON.
+Selecciona una consulta en cualquier página, haz clic derecho y elige **Enviar selección a PyroStudio**. Si PyroStudio está cerrado, se abre. Si no hay una conexión activa, la consulta espera a que te conectes.
 
-Chrome puede pedir confirmación antes de abrir la aplicación.
+Si algo falla, la extensión lo dice en una notificación.
 
-## Formato de la URI
+## Cuándo no envía
 
-```
-pyrostudio://import?type=<tipo>&payload=<contenido>
-```
+- **PDF y marcos de otro sitio:** ahí Chrome solo entrega el texto sin saltos de línea. Un comentario `--` se llevaría lo que sigue, por ejemplo el `WHERE` de un `DELETE`, así que la extensión pide copiar la consulta a mano.
+- **Páginas internas de Chrome (`chrome://`) y la Chrome Web Store:** Chrome no permite leerlas.
+- **Consultas de más de 5 MB.**
 
-| `type`  | `payload`                                     |
-| ------- | --------------------------------------------- |
-| `query` | Texto SQL seleccionado                        |
-| `url`   | URL `http` o `https` del recurso (CSV o JSON) |
+## Cómo se conecta
 
-`payload` va codificado con `encodeURIComponent`. Ejemplos:
+Usa la [mensajería nativa de Chrome](https://developer.chrome.com/docs/extensions/develop/concepts/native-messaging). Al activar la opción, PyroStudio se registra en los navegadores como `com.pyrostudio.bridge` y solo acepta a esta extensión: una página web no puede enviarle nada por su cuenta.
 
-```
-pyrostudio://import?type=query&payload=SELECT%20*%20FROM%20alumnos%3B
-pyrostudio://import?type=url&payload=https%3A%2F%2Fejemplo.com%2Fdatos.csv
+Mensaje y respuestas:
+
+```json
+{ "type": "query", "sql": "SELECT * FROM alumnos;" }
 ```
 
-## Seguridad para quien reciba la URI
+```json
+{ "ok": true }
+{ "ok": false, "error": "not_opened" }
+```
 
-Cualquier página web puede abrir un enlace `pyrostudio://`, no solo esta extensión. La aplicación debe tratar `payload` como contenido no confiable: mostrar la consulta en el editor **sin ejecutarla** y pedir confirmación antes de descargar una URL.
-
-## Limitaciones
-
-- No funciona en páginas internas de Chrome (`chrome://`) ni en la Chrome Web Store.
-- El sistema operativo limita la longitud de las URI, por lo que una consulta muy larga puede no llegar.
-- La extensión no comprueba que el enlace sea realmente CSV o JSON.
+`key` en `manifest.json` fija el identificador de la extensión (`hlbcnjiljnmlgdchmapjdnckejflabad`), que PyroStudio tiene en `EXTENSION_IDS` (`src-tauri/src/browser_link.rs`). La Chrome Web Store asigna otro al publicarla: hay que agregarlo a esa lista.
 
 ## Permisos
 
-- `contextMenus`: agrega las dos opciones del menú.
-- `scripting` y `activeTab`: leen la selección y abren la URI en la pestaña activa, solo al hacer clic en una opción.
+- `contextMenus`: agrega la opción del menú.
+- `scripting` y `activeTab`: leen la selección de la pestaña activa, solo al elegir la opción.
+- `nativeMessaging`: entrega la consulta a PyroStudio.
+- `notifications`: avisa cuando no se pudo enviar.

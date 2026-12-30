@@ -9,7 +9,7 @@
     "message": "The query was not sent"
   },
   "errorUnreadable": {
-    "message": "The text cannot be read here with its line breaks (this happens in PDFs and in parts from another site). Copy the query and paste it in PyroStudio."
+    "message": "Copy the query and paste it in PyroStudio. Its line breaks cannot be read here: it happens in PDFs and in parts from another site."
   },
   "errorNotLinked": {
     "message": "PyroStudio did not answer. Open it and turn on Settings > SQL editor > Receive queries from the browser."
