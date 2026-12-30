@@ -4,13 +4,11 @@ Los textos de la tienda están listos para copiar. Las imágenes están en `stor
 
 ## Orden
 
-La tienda asigna a la extensión un ID propio, y PyroStudio solo acepta los ID de su lista. Por eso va en este orden:
+El borrador ya está en la tienda, con el ID `edgcghimdkppfonkpfddgiellodfemle`, y PyroStudio ya lo acepta.
 
-1. **Ahora: subir el borrador.** Entra al [panel de desarrollador](https://chrome.google.com/webstore/devconsole), registra la cuenta (pago único) y pulsa **Add new item**. Sube el `.zip` que crea `python scripts/pack.py` en `dist/`. **No lo envíes a revisión todavía.**
-2. **Copiar el ID** del borrador (32 letras; también está en la dirección de la página) y, en la pestaña **Package**, la clave de **View public key**.
-3. **Antes de lanzar PyroStudio 2.0:** agregar ese ID a `EXTENSION_IDS` (`src-tauri/src/browser_link.rs`). Con la clave pública en `key` del `manifest.json`, la copia de desarrollo queda con el mismo ID que la tienda.
-4. **Publicar PyroStudio 2.0.** Sin él, quien revise la extensión no puede probarla.
-5. **Enviar a revisión.** Si quieres elegir el día, desmarca la publicación automática: hay 30 días para publicarla después de aprobada.
+1. **Publicar PyroStudio 2.0.** Sin él, quien revise la extensión no puede probarla.
+2. **Completar la ficha** en el [panel de desarrollador](https://chrome.google.com/webstore/devconsole) con los textos de abajo.
+3. **Enviar a revisión.** Si quieres elegir el día, desmarca la publicación automática: hay 30 días para publicarla después de aprobada.
 
 Para cada versión nueva: subir `version` en `manifest.json`, correr `python scripts/pack.py` y subir el `.zip`.
 

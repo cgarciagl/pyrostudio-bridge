@@ -40,7 +40,7 @@ Mensaje y respuestas:
 { "ok": false, "error": "not_opened" }
 ```
 
-`key` en `manifest.json` fija el identificador de la extensión (`hlbcnjiljnmlgdchmapjdnckejflabad`), que PyroStudio tiene en `EXTENSION_IDS` (`src-tauri/src/browser_link.rs`). En la Chrome Web Store el identificador es `edgcghimdkppfonkpfddgiellodfemle`, que también está en esa lista.
+`key` en `manifest.json` fija el identificador de la extensión (`edgcghimdkppfonkpfddgiellodfemle`), que PyroStudio tiene en `EXTENSION_IDS` (`src-tauri/src/browser_link.rs`). Es el mismo que tiene en la Chrome Web Store.
 
 ## Permisos
 

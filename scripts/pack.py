@@ -2,8 +2,8 @@
 
 Run it with: python scripts/pack.py
 
-The store assigns its own ID, so the "key" of manifest.json (which fixes the ID of the
-unpacked extension) is left out of the package.
+The "key" of manifest.json only gives the unpacked extension the ID it has in the store,
+which already knows it: it is left out of the package.
 """
 
 import json

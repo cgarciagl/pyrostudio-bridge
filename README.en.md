@@ -40,7 +40,7 @@ Message and answers:
 { "ok": false, "error": "not_opened" }
 ```
 
-`key` in `manifest.json` fixes the extension's ID (`hlbcnjiljnmlgdchmapjdnckejflabad`), which PyroStudio keeps in `EXTENSION_IDS` (`src-tauri/src/browser_link.rs`). In the Chrome Web Store the ID is `edgcghimdkppfonkpfddgiellodfemle`, which is also in that list.
+`key` in `manifest.json` fixes the extension's ID (`edgcghimdkppfonkpfddgiellodfemle`), which PyroStudio keeps in `EXTENSION_IDS` (`src-tauri/src/browser_link.rs`). It is the same one it has in the Chrome Web Store.
 
 ## Permissions
 
