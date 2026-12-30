@@ -48,3 +48,5 @@ Mensaje y respuestas:
 - `scripting` y `activeTab`: leen la selección de la pestaña activa, solo al elegir la opción.
 - `nativeMessaging`: entrega la consulta a PyroStudio.
 - `notifications`: avisa cuando no se pudo enviar.
+
+[Política de privacidad](PRIVACY.md) · [Publicar en la Chrome Web Store](store/PUBLICAR.md)

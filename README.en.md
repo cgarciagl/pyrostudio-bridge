@@ -48,3 +48,5 @@ Message and answers:
 - `scripting` and `activeTab`: read the selection of the active tab, only when you choose the option.
 - `nativeMessaging`: hands the query to PyroStudio.
 - `notifications`: tells you when it could not be sent.
+
+[Privacy policy](PRIVACY.md)
